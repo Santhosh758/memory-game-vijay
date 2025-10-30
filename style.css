@@ -1,0 +1,66 @@
+.bg_color{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+background-image: linear-gradient(red, yellow,red);}
+.container{
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+}
+.heading{
+    text-align: center;
+    font-family: "poppins";
+    font-size: 2rem;
+    font-weight: 500;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    grid-gap: 2em;
+
+
+}
+.card{
+    height: 250px;
+    width: 200px;
+    background-color: #ffff00;
+     display: grid;
+    place-items: center;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s all ease;
+}
+.card:hover{
+    transform: scale(1.03);
+}
+.card img{
+    width: 200px;
+    max-height: 250px;
+    opacity: 0;
+    border-radius:10px ;
+    transition: 03 all ease;
+}
+.card.clicked{
+    background-color: orange;
+}
+.card.checked{
+    background-color: lightgreen;
+}
+.card.clicked img, 
+.card.checked img{
+    opacity: 1;
+}
+.card.shake{
+    background-color: #f15f5f;
+    animation: shake 0.5s;
+}
+.btn{
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    background-color: aqua;
+}
+@keyframes shake{
+
+}
